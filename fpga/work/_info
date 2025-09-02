@@ -1,0 +1,203 @@
+m255
+K4
+z2
+!s12c _opt2
+Z0 !s99 nomlopt
+Z1 !s12c _opt1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+Z2 !s12c _opt
+R0
+R2
+R0
+R2
+R0
+R2
+R0
+R2
+R0
+!s11f vlog 2024.2 2024.05, May 20 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z3 dC:/Users/emmaa/my_designs/lab1
+T_opt
+!s110 1756707039
+VJa2;JLC9V;XH@gPQN6b`V2
+Z4 04 3 4 work top fast 0
+=1-9009df8c4aba-68b538de-249-50dc
+R0
+!s12f OEM25U1 
+Z5 !s12b OEM100
+Z6 !s124 OEM100
+Z7 !s135 nogc
+Z8 o-quiet -auto_acc_if_foreign -work work -L C:/lscc/radiant/2025.1/cae_library/simulation/libs/iCE40UP +acc
+Z9 tCvgOpt 0
+n@_opt
+Z10 OL;O;2024.2;79
+R3
+T_opt1
+!s110 1756756362
+V`60TJ4TWN3hh2?RQ8FZ>51
+R4
+04 6 4 work top_tb fast 0
+=1-9009df8c4aba-68b5f989-343-27f4
+R0
+!s12f OEM25U3 
+R5
+R6
+R7
+R8
+R9
+n@_opt1
+R10
+R3
+T_opt2
+!s110 1756797139
+VgZXKMiLoHPNNHGa`aD[k<2
+04 19 4 work seven_seg_testbench fast 0
+=1-9009df8c4aba-68b698d2-50-6130
+R0
+!s12f OEM25U2 
+R5
+R6
+R7
+R8
+R9
+n@_opt2
+R10
+vseven_seg
+2C:/Users/emmaa/my_designs/lab1/source/impl_1/seven_seg.sv
+Z11 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z12 !s110 1756797056
+!i10b 1
+!s100 ZP@OS;mTjUD?cUN3b>CYW3
+I@9J=ZVUC=_2QnFcmWL_cI0
+S1
+R3
+w1756792022
+8C:/Users/emmaa/my_designs/lab1/source/impl_1/seven_seg.sv
+FC:/Users/emmaa/my_designs/lab1/source/impl_1/seven_seg.sv
+!i122 18
+L0 5 29
+Z13 VDg1SIo80bB@j0V0VzS_@n1
+Z14 OL;L;2024.2;79
+r1
+!s85 0
+31
+Z15 !s108 1756797056.000000
+!s107 C:/Users/emmaa/my_designs/lab1/source/impl_1/seven_seg.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/emmaa/my_designs/lab1/source/impl_1/seven_seg.sv|
+!i113 0
+Z16 o-work work -sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R9
+vseven_seg_testbench
+2C:/Users/emmaa/my_designs/lab1/source/impl_1/seven_seg_tb.sv
+R11
+R12
+!i10b 1
+!s100 8bfR4X>PZBPO7JW>I]Tcb0
+IPVb_Tf<Im4;c_?3b1KLl03
+S1
+R3
+w1756796233
+8C:/Users/emmaa/my_designs/lab1/source/impl_1/seven_seg_tb.sv
+FC:/Users/emmaa/my_designs/lab1/source/impl_1/seven_seg_tb.sv
+!i122 19
+L0 6 55
+R13
+R14
+r1
+!s85 0
+31
+R15
+!s107 C:/Users/emmaa/my_designs/lab1/source/impl_1/seven_seg_tb.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/emmaa/my_designs/lab1/source/impl_1/seven_seg_tb.sv|
+!i113 0
+R16
+R9
+vtop
+2C:/Users/emmaa/my_designs/lab1/source/impl_1/lab1_ea.sv
+R11
+R12
+!i10b 1
+!s100 6RbYi2W=nQTcN?Tc5mIBK1
+INO;j>36?;6HX6:0PeOg2T1
+S1
+R3
+w1756792265
+8C:/Users/emmaa/my_designs/lab1/source/impl_1/lab1_ea.sv
+FC:/Users/emmaa/my_designs/lab1/source/impl_1/lab1_ea.sv
+!i122 17
+L0 5 37
+R13
+R14
+r1
+!s85 0
+31
+!s108 1756797055.000000
+!s107 C:/Users/emmaa/my_designs/lab1/source/impl_1/lab1_ea.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/emmaa/my_designs/lab1/source/impl_1/lab1_ea.sv|
+!i113 0
+R16
+R9
+vtop_tb
+Z17 2C:/Users/emmaa/my_designs/lab1/source/impl_1/top_tb.sv
+R11
+!s110 1756756428
+!i10b 1
+!s100 koiN5`Ib]QYkh?_zAUCk41
+If5nFABMXj4DMWOQ8>o@QW0
+S1
+R3
+w1756756199
+Z18 8C:/Users/emmaa/my_designs/lab1/source/impl_1/top_tb.sv
+Z19 FC:/Users/emmaa/my_designs/lab1/source/impl_1/top_tb.sv
+!i122 16
+L0 4 44
+R13
+R14
+r1
+!s85 0
+31
+!s108 1756756428.000000
+Z20 !s107 C:/Users/emmaa/my_designs/lab1/source/impl_1/top_tb.sv|
+!s90 -reportprogress|300|-work|work|C:/Users/emmaa/my_designs/lab1/source/impl_1/top_tb.sv|
+!i113 0
+o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R9
+vtop_testbench
+R17
+R11
+R12
+!i10b 1
+!s100 IHNooc2E9c]7J8CobR?SS3
+IP;`J8Mza2Wi24mjD90N?Y0
+S1
+R3
+w1756795707
+R18
+R19
+!i122 20
+L0 6 58
+R13
+R14
+r1
+!s85 0
+31
+R15
+R20
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/emmaa/my_designs/lab1/source/impl_1/top_tb.sv|
+!i113 0
+R16
+R9
